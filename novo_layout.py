@@ -288,6 +288,8 @@ def _extrair_grupo(grupo, dicioDetecta, dicioPasta, dpagro):
     corpo_inicio = None
     abertura = (
         r'(?:Rogo\s+instruções|'
+        r'Rogo\s+providências|'
+        r'Peço\s+instruções|'
         r'Solicito\s+providências|'
         r'Informo|'
         r'Cumpr[ioe]\s+instruções|'
